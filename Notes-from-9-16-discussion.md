@@ -1,11 +1,10 @@
-
 Each authority:
-	routes
-	get data dynamically
-	get data bulk load
-	storing data
-	updating/refresh
-	querying
+* 	routes
+* 	get data dynamically
+* 	get data bulk load
+* 	storing data
+* 	updating/refresh
+* 	querying
 	
 	Given an ID full term
 	Then I should have the full record
