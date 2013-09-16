@@ -1,1 +1,1 @@
-Welcome to the questioning_authority wiki!
+[Notes from 9-16 meeting](https://github.com/projecthydra/questioning_authority/wiki/Notes-from-9-16-discussion)
