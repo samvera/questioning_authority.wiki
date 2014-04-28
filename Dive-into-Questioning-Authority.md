@@ -27,11 +27,6 @@ Your system should have the following installed before beginning the walkthrough
 1. [[Lesson: Build an Autocomplete View]]
 1. [[Lesson: Get More Information on a Term Response]]
 
-## Bonus
-You've completed the main tutorial, the following lessons can be completed in any order based on your interests:  
-
-1. [[Lesson: Using Local Vocabularies]]  
-
 # Next Steps
 
 TODO
