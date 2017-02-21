@@ -12,6 +12,7 @@ This wiki is targeted towards developers who are implementing the Questioning Au
 - [API Documentation](http://rdoc.info/github/projecthydra/questioning_authority/)
 - [[Migration Notes]]
 - [[Local Authority Files]]
+- [[Using with autocomplete in Sufia]]
 
 
 ### Reference for Hydra Contributors/Committers
