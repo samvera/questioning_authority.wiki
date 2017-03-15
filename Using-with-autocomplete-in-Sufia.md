@@ -19,7 +19,7 @@ cp SUFIA_DIR/app/assets/javascripts/sufia.js Rails.root/app/assets/javascripts/S
 
 Assumes the property name is keywords.
 
-Create a keywords.ec6 (Ecmascript6) file in Rails.root/app/assets/javascripts/sufia/autocomplete
+Create a keywords.es6 (Ecmascript6) file in Rails.root/app/assets/javascripts/sufia/autocomplete
 It should look like this:
 
 ```
