@@ -4,6 +4,18 @@ This documentation addresses adding a new authority that accesses a non-linked d
 taken the same implementation approach.  This document attempts to lay out the best practices for adding authorities to maximize the use 
 of common method names.
 
+**Table of Contents**
+
+* (Basic Actions)[#basic-actions]
+* (Understanding Existing Authorities)[#understanding-existing-authorities]
+  * (Support Classes)[#support-classes]
+  * (Authorities)[#authorities]
+* (Checklist of adding an authority)[#checklist-of-adding-an-authority] 
+  * (Required for all authorities)[#required-for-all-authorities]
+  * (Supporting Search)[#supporting-search]
+  * (Supporting Term Fetch (aka Find))[#supporting-term-fetch-(aka-find)]
+  * (Supporting Listing Terms (aka All))[#supporting-listing-terms-(aka-all)]
+  
 ## Basic Actions
 
 All authorities are trying to support three basic functions...
@@ -25,8 +37,8 @@ may not support the action.
 
 Qa::Authorities::Base
 * defines the abstract interface with methods
-  * all
-  * find(id)
+  * `all`
+  * `find(id)`
 
 #### WebServiceBase
 
@@ -119,7 +131,7 @@ TBD
 
 ## Checklist of adding an authority
 
-### Required for all authoroties
+### Required for all authorities
 
 TBD
 
