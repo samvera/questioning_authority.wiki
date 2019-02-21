@@ -24,7 +24,7 @@ on how to contribute new authorities to QA.
 
 ----
 
-(Old Documentation)[https://github.com/samvera/questioning_authority/wiki/Old-Home]
+[Old Documentation](https://github.com/samvera/questioning_authority/wiki/Old-Home)
 
 
 

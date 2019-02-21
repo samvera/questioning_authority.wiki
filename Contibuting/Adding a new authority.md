@@ -49,7 +49,7 @@ Qa::Authorities::WebServiceBase
 
 ### Authorities
 
-#### Assign Fast
+#### Assign Fast (aka OCLC FAST)
 
 `Qa::Authorities::AssignFast`
 * extend `AuthorityWithSubAuthority`
