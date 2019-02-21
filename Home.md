@@ -1,24 +1,29 @@
 # Questioning Authority Wiki
 
-This wiki is targeted towards developers who are implementing the Questioning Authority gem.
+Welcome to Questioning Authority (QA) Wiki.  You will find information here on using QA to connect to authorities and information 
+on how to contribute new authorities to QA.
 
-## Getting Started
+----
 
-- **Tutorial:** [[Dive into Questioning Authority]]
-- **Tutorial:** [[Add Your Own Vocabulary]]
+## Using Questioning Authority
 
-## Documentation
+* [[Connecting to GeoNames]]
+* [[Connecting to Library of Congress (LOC)]]
+* [[Connecting to Medical Subject Headings (MeSH)]]
+* [[Connecting to OCLC FAST]]
+* [[Creating custom controlled vocabularies]]
+* [[Using the Linked Data module to access authorities]]
 
-- [API Documentation](http://rdoc.info/github/samvera/questioning_authority/)
-- [[Migration Notes]]
-- [[Local Authority Files]]
-- [[Using with autocomplete in Sufia]]
+----
+
+## Contributing to Questioning Authority
+
+* [[Template for authority documentation]]
+* [[Adding a new authority]]
+
+----
+
+(Old Documentation)[https://github.com/samvera/questioning_authority/wiki/Old-Home]
 
 
-### Reference for Hydra Contributors/Committers
 
-If you are making changes to the hydra-head code itself, you will want to read
-
-- [[For Contributors]]
-
-[Notes from 9-16 meeting](https://github.com/samvera/questioning_authority/wiki/Notes-from-9-16-discussion)
