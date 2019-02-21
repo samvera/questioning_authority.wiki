@@ -1,8 +1,6 @@
-## Connecting to Library of Congress (LOC)
-
 ### Overview
 
-LOC already provides a REST API to query their headings. QA provides a wrapper around this to augment its
+Library of Congres (LOC) already provides a REST API to query their headings. QA provides a wrapper around this to augment its
 functionality and refine it so that it is congruent with the other authorities in QA.  For example,
 searching subject headings from LOC uses the subjects sub-authority.  
 

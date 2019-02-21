@@ -1,4 +1,4 @@
-## Connecting to _Authority Name_
+_NAME THE FILE: Connecting-to-AUTHORITY-NAME.md_
 
 ### Overview
 
@@ -11,14 +11,18 @@ _OR include the phrase:_ _No additional setup required._
 
 ### Accessing via QA
 
-Authority: | REPLACE WITH _authority_abbreviation_ used to access the authority through QA (ex. loc, fast, getty, etc.) |
+Authority: | REPLACE WITH _AUTHORITY_ABBREVIATION_ used to access the authority through QA (ex. loc, fast, getty, etc.) |
 ---------- | ------------
 
 **Subauthorities:**
 
-_REPLACE WITH bulleted list of supported subauthorities.  If a different set of authorities is supported for searching and term fetch, break the list as follows.__  
+_REPLACE WITH bulleted list of supported subauthorities._  
+_OR If a different set of authorities is supported for searching and term fetch, break the list as follows.__  
+
 * **for search:** _List of subauthorities for searching._ 
 * **for term:** _List of subauthorities for fetching terms._
+
+_OR If there are no subauthorities, include the phrase:_ _None supported_
 
 _REMOVE THESE INSTRUCTIONS If this authority is also supported under the linked data module for QA, include the following statement._
 
@@ -30,9 +34,9 @@ NOTE: The linked data module for QA also provides access to this authority.  It 
 
 _REMOVE THESE INSTRUCTIONS Include one or two examples that can be used to test the connection to this authority's *search* API.  Include search across subauthorities if supported.  And include a subauthority example if supported._
 
-#### Example search subauthority `name of subauthority`:
+#### Example search subauthority `_SUBAUTHORITY_NAME_`:
 
-    /qa/search/_authority_abbreviation_/_subauthority_abbreviation_?q=_query_string_
+    /qa/search/_AUTHORITY_ABBREVIATION_/_SUBAUTHORITY__?q=_query_string_
 
 Result:
 
@@ -40,7 +44,7 @@ Result:
 
 _REMOVE THESE INSTRUCTIONS It is recommended that you include the URL that the QA request is converted to for accessing the authority natively.  This is helpful for debugging and general understanding of how the data is being produced._
 
-NOTE: The qa request is converted to the following _authority_name_ request.  This is for information only.  You do not need to know this to use QA.
+NOTE: The qa request is converted to the following _AUTHORITY_NAME_ request.  This is for information only.  You do not need to know this to use QA.
 
     http://example.url.to.authority.api
 
@@ -51,9 +55,9 @@ NOTE: The qa request is converted to the following _authority_name_ request.  Th
 
 _REMOVE THESE INSTRUCTIONS Include one or two examples that can be used to test the connection to this authority's *term* API.  Include search across subauthorities if supported.  And include a subauthority example if supported._
 
-#### Example fetch from subauthority `name of subauthority`:
+#### Example fetch from subauthority `_SUBAUTHORITY_NAME_`:
 
-    /qa/show/_authority_abbreviation_/_subauthority_/_id_
+    /qa/show/_AUTHORITY_ABBREVIATION_/_SUBAUTHORITY_/_id_
     
 Result:
 
@@ -61,7 +65,7 @@ Result:
 
 _REMOVE THESE INSTRUCTIONS It is recommended that you include the URL that the QA request is converted to for accessing the authority natively.  This is helpful for debugging and general understanding of how the data is being produced._
 
-NOTE: The qa request is converted to the following _authority_name_ request.  This is for information only.  You do not need to know this to use QA.
+NOTE: The qa request is converted to the following _AUTHORITY_NAME_ request.  This is for information only.  You do not need to know this to use QA.
 
     http://example.url.to.authority.api
 

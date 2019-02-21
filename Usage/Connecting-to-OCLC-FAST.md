@@ -1,5 +1,3 @@
-## Connecting to OCLC FAST
-
 ### Overview
 
 QA provides a wrapper around OCLC's FAST autocomplete service. The following subauthorities are available:
