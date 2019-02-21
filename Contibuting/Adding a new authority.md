@@ -10,7 +10,7 @@ of common method names.
 * [Understanding Existing Authorities](#understanding-existing-authorities)
   * [Support Classes](#support-classes)
   * [Authorities](#authorities)
-* [Checklist of adding an authority](#checklist-of-adding-an-authority) 
+* [Checklist for adding an authority](#checklist-of-adding-an-authority) 
   * [Required for all authorities](#required-for-all-authorities)
   * [Supporting Search](#supporting-search)
   * [Supporting Term Fetch (aka Find)](#supporting-term-fetch-aka-find)
@@ -129,7 +129,7 @@ NOT SUPPORTED
 TBD 
  
 
-## Checklist of adding an authority
+## Checklist for adding an authority
 
 ### Required for all authorities
 
