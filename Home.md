@@ -8,6 +8,7 @@ on how to contribute new authorities to QA.
 ## Using Questioning Authority
 
 * [[Connecting to GeoNames]]
+* [[Connecting to Getty]]
 * [[Connecting to Library of Congress (LOC)]]
 * [[Connecting to Medical Subject Headings (MeSH)]]
 * [[Connecting to OCLC FAST]]
@@ -18,8 +19,8 @@ on how to contribute new authorities to QA.
 
 ## Contributing to Questioning Authority
 
-* [[Template for authority documentation]]
 * [[Adding a new authority]]
+* [[Template for authority documentation]]
 
 ----
 
