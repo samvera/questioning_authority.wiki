@@ -6,15 +6,15 @@ of common method names.
 
 **Table of Contents**
 
-* (Basic Actions)[#basic-actions]
-* (Understanding Existing Authorities)[#understanding-existing-authorities]
-  * (Support Classes)[#support-classes]
-  * (Authorities)[#authorities]
-* (Checklist of adding an authority)[#checklist-of-adding-an-authority] 
-  * (Required for all authorities)[#required-for-all-authorities]
-  * (Supporting Search)[#supporting-search]
-  * (Supporting Term Fetch (aka Find))[#supporting-term-fetch-(aka-find)]
-  * (Supporting Listing Terms (aka All))[#supporting-listing-terms-(aka-all)]
+* [Basic Actions](#basic-actions)
+* [Understanding Existing Authorities](#understanding-existing-authorities)
+  * [Support Classes](#support-classes)
+  * [Authorities](#authorities)
+* [Checklist of adding an authority](#checklist-of-adding-an-authority) 
+  * [Required for all authorities](#required-for-all-authorities)
+  * [Supporting Search](#supporting-search)
+  * [Supporting Term Fetch (aka Find)][#supporting-term-fetch-(aka-find))
+  * [Supporting Listing Terms (aka All)](#supporting-listing-terms-(aka-all))
   
 ## Basic Actions
 
