@@ -104,7 +104,7 @@ NOTE: The qa request is converted to the following Getty request.  This is for i
 
     http://vocab.getty.edu/download/json?uri=http://vocab.getty.edu/aat/300053264.json"
 
-#### Example fetch from subauthority `tgn``:
+#### Example fetch from subauthority `tgn`:
 
     /qa/show/getty/tgn/1028772
     
