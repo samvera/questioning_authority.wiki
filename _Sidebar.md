@@ -2,6 +2,7 @@
 ----
 **Using Questioning Authority**
 * [[Connecting to GeoNames]]
+* [[Connecting to Getty]]
 * [[Connecting to Library of Congress (LOC)]]
 * [[Connecting to Medical Subject Headings (MeSH)]]
 * [[Connecting to OCLC FAST]]
