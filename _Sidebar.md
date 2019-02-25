@@ -6,10 +6,14 @@
 * [[Connecting to Library of Congress (LOC)]]
 * [[Connecting to Medical Subject Headings (MeSH)]]
 * [[Connecting to OCLC FAST]]
+
+**Custom Controlled Vocabularies**
 * [[Creating custom controlled vocabularies]]
   * [[Connecting to States local controlled vocabulary]]
   * [[Creating a custom controlled vocabulary via YAML]]
   * [[Creating a custom controlled vocabulary via a database]]
+  
+**Linked Data Access to Authorities**  
 * [[Using the Linked Data module to access authorities]]
 ----
 **Contributing to Questioning Authority**

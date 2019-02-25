@@ -7,15 +7,20 @@ on how to contribute new authorities to QA.
 
 ## Using Questioning Authority
 
+### Connecting to authorities via predefined modules
 * [[Connecting to GeoNames]]
 * [[Connecting to Getty]]
 * [[Connecting to Library of Congress (LOC)]]
 * [[Connecting to Medical Subject Headings (MeSH)]]
 * [[Connecting to OCLC FAST]]
+
+### Customized Controlled Vocabularies
 * [[Creating custom controlled vocabularies]]
   * [[Connecting to States local controlled vocabulary]]
   * [[Creating a custom controlled vocabulary via YAML]]
   * [[Creating a custom controlled vocabulary via a database]]
+  
+### Connecting to authorities via linked data  
 * [[Using the Linked Data module to access authorities]]
 
 ----
