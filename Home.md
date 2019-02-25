@@ -13,6 +13,9 @@ on how to contribute new authorities to QA.
 * [[Connecting to Medical Subject Headings (MeSH)]]
 * [[Connecting to OCLC FAST]]
 * [[Creating custom controlled vocabularies]]
+  * [[Connecting to States local controlled vocabulary]]
+  * [[Creating a custom controlled vocabulary via YAML]]
+  * [[Creating a custom controlled vocabulary via a database]]
 * [[Using the Linked Data module to access authorities]]
 
 ----

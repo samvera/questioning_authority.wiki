@@ -76,7 +76,7 @@ NOTE: The qa request is converted to the following _AUTHORITY_NAME_ request.  Th
 _REMOVE THESE INSTRUCTIONS Include an example that lists all terms if supported._
 _OR include phase_...  _Not supported_
 
-    /qa/show/_AUTHORITY_ABBREVIATION_/_SUBAUTHORITY_/_id_
+    /qa/terms/_AUTHORITY_ABBREVIATION_/_SUBAUTHORITY_/
     
 Result:
 
