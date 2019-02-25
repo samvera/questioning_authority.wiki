@@ -8,7 +8,17 @@ Run the generator to install configuration files and an example authority.
 
     rails generate qa:local:files
     
-This creates the file `config/authorities/states.yml`
+This creates the file `config/authorities/states.yml`.  The following gives a few examples of terms defined in that file.
+
+```
+:terms:
+    - :id: AL
+      :term: Alabama
+    - :id: AK
+      :term: Alaska
+    - :id: AZ
+      :term: Arizona
+```
 
 ### Accessing via QA
 
@@ -33,6 +43,8 @@ Result:
       {"id":"NC","label":"North Carolina"},
       {"id":"ND","label":"North Dakota"}
     ]
+
+NOTE: The search searches terms, but not IDs.  If you search for `q=NC`, the result set will be empty.
 
 ----
 
