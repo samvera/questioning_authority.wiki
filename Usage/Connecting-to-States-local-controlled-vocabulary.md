@@ -66,10 +66,11 @@ Result:
     
 Result:
 
-    [{"id":"AL","label":"Alabama","active":true},
-     {"id":"AK","label":"Alaska","active":true},
-     {"id":"AZ","label":"Arizona","active":true},
-     etc.
+    [
+      {"id":"AL","label":"Alabama","active":true},
+      {"id":"AK","label":"Alaska","active":true},
+      {"id":"AZ","label":"Arizona","active":true},
+      etc.
     ]
     
 ----
