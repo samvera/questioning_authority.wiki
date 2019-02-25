@@ -53,7 +53,7 @@ NOTE: The qa request is converted to the following _AUTHORITY_NAME_ request.  Th
 
 ### Example term fetch request
 
-_REMOVE THESE INSTRUCTIONS Include one or two examples that can be used to test the connection to this authority's *term* API.  Include search across subauthorities if supported.  And include a subauthority example if supported._
+_REMOVE THESE INSTRUCTIONS Include one or two examples that can be used to test the connection to this authority's *term* API.  Include a subauthority example if supported._
 
 #### Example fetch from subauthority `_SUBAUTHORITY_NAME_`:
 
@@ -68,6 +68,19 @@ _REMOVE THESE INSTRUCTIONS It is recommended that you include the URL that the Q
 NOTE: The qa request is converted to the following _AUTHORITY_NAME_ request.  This is for information only.  You do not need to know this to use QA.
 
     http://example.url.to.authority.api
+
+----
+
+### Example list all terms
+
+_REMOVE THESE INSTRUCTIONS Include an example that lists all terms if supported._
+_OR include phase_...  _Not supported_
+
+    /qa/show/_AUTHORITY_ABBREVIATION_/_SUBAUTHORITY_/_id_
+    
+Result:
+
+    _REPLACE WITH example results (abbreviated if long)_   
 
 ----
 

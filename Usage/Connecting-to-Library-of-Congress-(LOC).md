@@ -80,6 +80,12 @@ Result:
     
 ----
 
+### Example list all terms
+
+_Not supported_
+
+----
+
 ### Documentation
 
 LOC documents there API at...  Techcenter -> [Searching](https://id.loc.gov/techcenter/searching.html)

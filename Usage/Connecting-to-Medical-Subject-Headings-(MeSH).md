@@ -72,6 +72,12 @@ NOTE: The qa request fetches the term from the downloaded data in your local dat
 
 ----
 
+### Example list all terms
+
+_Not supported_
+
+----
+
 ### Documentation
 
 MeSH is downloaded to your local database, so API documentation is not applicable.  You can get general information about 

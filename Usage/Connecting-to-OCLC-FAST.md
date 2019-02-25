@@ -62,6 +62,12 @@ TBD
 
 ----
 
+### Example list all terms
+
+_Not supported_
+
+----
+
 ### Documentation
 
 _Provide a link to the documentation that was used to build this connection to the authority._

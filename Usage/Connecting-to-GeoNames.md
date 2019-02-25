@@ -86,6 +86,12 @@ NOTE: The qa request is converted to the following GeoNames request.  This is fo
 
 ----
 
+### Example list all terms
+
+_Not supported_
+
+----
+
 ### Documentation
 
 GeoNames documents there API at...  https://www.geonames.org/export/web-services.html
