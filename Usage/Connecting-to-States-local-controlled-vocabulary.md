@@ -44,7 +44,7 @@ Result:
       {"id":"ND","label":"North Dakota"}
     ]
 
-NOTE: The search searches terms, but not IDs.  If you search for `q=NC`, the result set will be empty.
+NOTE: The search searches terms, but not IDs.  If you search for `q=NC`, the result set will be empty.  It is also case sensitive.  A search for `q=nor` will not return North Carolina and North Dakota.  It returns an empty set.
 
 ----
 
