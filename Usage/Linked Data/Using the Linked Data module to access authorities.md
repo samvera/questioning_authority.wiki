@@ -36,7 +36,7 @@ There are existing configurations to many commonly used authorities.  You can ge
 * [dbPedia](https://github.com/ld4p/linked_data_authorities/blob/master/qa_dbpedia/config/authorities/linked_data/dbpedia_direct.json)
 * [GeoNames](https://github.com/ld4p/linked_data_authorities/blob/master/qa_geonames/config/authorities/linked_data/geonames_direct.json)
 * [Library of Congress (LOC)](https://github.com/ld4p/linked_data_authorities/blob/master/qa_loc/config/authorities/linked_data/loc_direct.json) (NOTE: term fetch access only)
-* [NALT (Agricultural Thesaurus)[https://github.com/ld4p/linked_data_authorities/blob/master/qa_nalt/config/authorities/linked_data/nalt_direct.json]
+* [NALT (Agricultural Thesaurus)](https://github.com/ld4p/linked_data_authorities/blob/master/qa_nalt/config/authorities/linked_data/nalt_direct.json)
 * [OCLC FAST](https://github.com/samvera/questioning_authority/blob/master/config/authorities/linked_data/oclc_fast.json)
 
 To use, simply copy the configuration file and place it in... `config/authorities/linked_data` directory.
