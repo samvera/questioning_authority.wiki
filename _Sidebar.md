@@ -19,7 +19,7 @@
 * [[Using the Linked Data module to access authorities]]
 ----
 **Contributing to Questioning Authority**
-* [[Adding a new authority]]
+* [[Adding a new external authority]]
 * [[Template for authority documentation]]
 ----
 

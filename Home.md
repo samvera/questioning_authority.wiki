@@ -29,7 +29,7 @@ on how to contribute new authorities to QA.
 
 ## Contributing to Questioning Authority
 
-* [[Adding a new authority]]
+* [[Adding a new external authority]]
 * [[Template for authority documentation]]
 
 ----
