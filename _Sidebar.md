@@ -12,7 +12,8 @@
   * [[Connecting to States local controlled vocabulary]]
   * [[Creating a custom controlled vocabulary via YAML]]
   * [[Creating a custom controlled vocabulary via a database]]
-  
+  * [[Adding-a-local-authority-module]]
+
 **Linked Data Access to Authorities**  
 * [[Using the Linked Data module to access authorities]]
 ----

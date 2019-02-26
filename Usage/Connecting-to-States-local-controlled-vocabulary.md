@@ -48,7 +48,7 @@ Result:
 NOTES: 
 
 * Search searches terms, but not IDs.  If you search for `q=NC`, the result set will be empty.  
-* Search is case insensitive.  The result set is the same when searching for `q=nor`.
+* Search is NOT case-sensitive.  The result set is the same when searching for `q=nor`.
 
 ----
 

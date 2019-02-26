@@ -19,7 +19,8 @@ on how to contribute new authorities to QA.
   * [[Connecting to States local controlled vocabulary]]
   * [[Creating a custom controlled vocabulary via YAML]]
   * [[Creating a custom controlled vocabulary via a database]]
-  
+  * [[Adding-a-local-authority-module]]
+
 ### Connecting to authorities via linked data  
 * [[Using the Linked Data module to access authorities]]
 

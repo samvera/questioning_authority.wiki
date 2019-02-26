@@ -1,6 +1,6 @@
 ### Overview
 
-Custom controlled vocabularies can be defined with terms listed in a YAML file.  This approach is best for small vocabularies that do not change often.  The (states vocabulary)[Connecting-to-States-local-controlled-vocabulary.md] is an example of this kind of custom controlled vocabulary.
+When the custom controlled vocabulary is small and does not change often, the easiest approach is to define the set of terms by listing them in a YAML file.  The (states vocabulary)[Connecting-to-States-local-controlled-vocabulary.md] is an example of this kind of custom controlled vocabulary that is provided by QA.
 
 ### Prerequisites
     
@@ -70,7 +70,7 @@ Result:
 NOTES: 
 
 * Search searches terms, but not IDs.  If you search for `q=id`, the result set will be empty.  
-* Search is case insensitive.  The result set is the same when searching for `q=term`.
+* Search is NOT case-sensitive.  The result set is the same when searching for `q=term`.
 * Inactive terms ARE included in the result set, which is why the result set includes `{"id":"id2","label":"Term 2"}`.
 
 #### Example search subauthority `min_example`:
