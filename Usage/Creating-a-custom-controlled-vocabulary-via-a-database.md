@@ -26,16 +26,16 @@ To create these tables, run the generator...
 
 FOR EACH VOCABULARY: This step is performed for each database backed vocubulary you want to create.  The commands are run once to create the vocabulary and add terms in the database.  You can run it from a script or through `rails console`.
 
-This section shows an example that creates a controlled vocabulary named `language` and adds some terms.
+This section shows an example that creates a controlled vocabulary named `languages` and adds some terms.
 
 ##### Create the vocabulary
 
 Run the following once per vocabulary to create the new vocabulary...
 
-    language_auth = Qa::LocalAuthority.find_or_create_by(name: 'languages')
+    languages_auth = Qa::LocalAuthority.find_or_create_by(name: 'languages')
     
 NOTES: 
-* Substitute the name of your vocabulary in place of `'language'`.  This will be used as the subauthority name for the `local` authority in the QA URL when requesting terms from this vocabulary.
+* Substitute the name of your vocabulary in place of `'languages'`.  This will be used as the subauthority name for the `local` authority in the QA URL when requesting terms from this vocabulary.
 * You will use the returned instance of `Qa::LocalAuthority` when adding new terms.
 * If you execute this command twice, it will return the existing vocabulary which is useful for making changes to the set of terms at a later date.
 
@@ -43,24 +43,24 @@ NOTES:
 
 `Qa::LocalAuthorityEntry` is an ActiveRecord model, so you have access to all the usual ActiveRecord methods for adding, updating, and deleting entries.  The following is used to add new terms...
 
-    Qa::LocalAuthorityEntry.create(local_authority: language_auth,
+    Qa::LocalAuthorityEntry.create(local_authority: languages_auth,
                                    label: 'German',
                                    uri: 'http://id.loc.gov/vocabulary/languages/ger')
-    Qa::LocalAuthorityEntry.create(local_authority: language_auth,
+    Qa::LocalAuthorityEntry.create(local_authority: languages_auth,
                                    label: 'German, Middle High (ca. 1050-1500)',
                                    uri: 'http://id.loc.gov/vocabulary/languages/gmh')
-    Qa::LocalAuthorityEntry.create(local_authority: language_auth,
+    Qa::LocalAuthorityEntry.create(local_authority: languages_auth,
                                    label: 'German, Old High (ca. 750-1050)',
                                    uri: 'http://id.loc.gov/vocabulary/languages/goh')
-    Qa::LocalAuthorityEntry.create(local_authority: language_auth,
+    Qa::LocalAuthorityEntry.create(local_authority: languages_auth,
                                    label: 'French',
                                    uri: 'http://id.loc.gov/vocabulary/languages/fre')
-    Qa::LocalAuthorityEntry.create(local_authority: language_auth,
+    Qa::LocalAuthorityEntry.create(local_authority: languages_auth,
                                    label: 'Uighur',
                                    uri: 'http://id.loc.gov/vocabulary/languages/uig')
 
 NOTES: 
-* Substitute the instance variable you created using `Qa::LocaslAuthority.find_or_create_by` in place of `language_auth`.
+* Substitute the instance variable you created using `Qa::LocaslAuthority.find_or_create_by` in place of `languages_auth`.
 * label and uri are the data from the new term entry
 
 #### Adding an index
