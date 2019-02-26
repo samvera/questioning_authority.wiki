@@ -24,7 +24,7 @@ To create these tables, run the generator...
 
 #### Create the controlled vocabulary
 
-FOR EACH VOCABULARY: This step is performed for each database backed vocubulary you want to create.  The commands are run once to register the vocabulary and add terms in the database.  You can run it from a script or through `rails console`.
+FOR EACH VOCABULARY: This step is performed for each database backed vocubulary you want to create.  The commands are run once to create the vocabulary and add terms in the database.  You can run it from a script or through `rails console`.
 
 This section shows an example that creates a controlled vocabulary named `language` and adds some terms.
 
@@ -37,7 +37,7 @@ Run the following once per vocabulary to create the new vocabulary...
 NOTES: 
 * Substitute the name of your vocabulary in place of `'language'`.  This will be used as the subauthority name for the `local` authority in the QA URL when requesting terms from this vocabulary.
 * You will use the returned instance of `Qa::LocalAuthority` when adding new terms.
-* If you execute this command twice, it will return the existing registered vocabulary which is useful for making changes to the set of terms at a later date.
+* If you execute this command twice, it will return the existing vocabulary which is useful for making changes to the set of terms at a later date.
 
 ##### Add terms to the vocabulary
 
