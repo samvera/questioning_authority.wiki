@@ -9,8 +9,8 @@ When the custom controlled vocabulary is larger or may change often, the terms c
 ONE TIME ONLY:  If you are creating multiple database backed custom controlled vocabularies, perform this step only once.
 
 The `qa:local:tables` generator will create two tables and associated ActiveRecord models: 
-* Qa::LocalAuthority which holds the names of the database backed vocabularies, and 
-* Qa::LocalAuthorityEntry which holds the terms for the database backed vocabularies.  
+* Qa::LocalAuthority - holds the names of the database backed vocabularies, and 
+* Qa::LocalAuthorityEntry - holds the terms for the database backed vocabularies.  
 
 To create these tables, run the generator...
 
