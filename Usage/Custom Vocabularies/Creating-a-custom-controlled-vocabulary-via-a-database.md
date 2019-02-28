@@ -35,7 +35,7 @@ Run the following once per vocabulary to create the new vocabulary...
     languages_auth = Qa::LocalAuthority.find_or_create_by(name: 'languages')
     
 NOTES: 
-* Substitute the name of your vocabulary in place of `'languages'`.  This will be used as the subauthority name for the `local` authority in the QA URL when requesting terms from this vocabulary.
+* Substitute in place of `'languages'` the name of your vocabulary.  This will be used as the subauthority name for the `local` authority in the QA URL when requesting terms from this vocabulary.
 * You will use the returned instance of `Qa::LocalAuthority` when adding new terms.
 * If you execute this command twice, it will return the existing vocabulary which is useful for making changes to the set of terms at a later date.
 
@@ -60,7 +60,7 @@ NOTES:
                                    uri: 'http://id.loc.gov/vocabulary/languages/uig')
 
 NOTES: 
-* Substitute the instance variable you created using `Qa::LocaslAuthority.find_or_create_by` in place of `languages_auth`.
+* Substitute in place of `languages_auth` the instance variable you created using `Qa::LocaslAuthority.find_or_create_by`.
 * label and uri are the data from the new term entry
 
 #### Adding an index
@@ -80,7 +80,7 @@ Registration of database backed controlled vocabularies needs to happen everytim
     Qa::Authorities::Local.register_subauthority('languages', 'Qa::Authorities::Local::TableBasedAuthority')
     
 NOTES:
-* Substitute the name you used when creating `Qa::LocalAuthority` for `'languages'`
+* Substitute in place of `'languages'` the name you used when creating `Qa::LocalAuthority`.  This will be the namespace used to identify this vocabulary in the QA request URLs.
 
 **Note: If you are using MYSQL as your database and used the MYSQL database generator, register the MysqlTableBasedAuthority instead of the TableBasedAuthority**
 
@@ -91,7 +91,7 @@ Authority: | local
 
 **Subauthorities:**
 
-* _name_used_when_creating_Qa::LocalAuthority_ (e.g. `languages`)
+* _namespace_used_when_registering_the_local_subauthority_ (e.g. `languages`)
 
 ----
 
@@ -117,7 +117,6 @@ NOTES:
 ### Example term fetch request for custom vocabulary `languages`:
 
     /qa/show/local/languages/http%3A%2F%2Fid%2Eloc%2Egov%2Fvocabulary%2Flanguages%2Ffre
-    /qa/show/local/languages/http://id.loc.gov/vocabulary/languages/fre
     
 Result:
 
