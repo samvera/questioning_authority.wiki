@@ -25,7 +25,7 @@ To create a new authority, you will need to...
 
 * identify search API URL that returns linked data
 * identify term fetch API URL that returns linked data
-* create configuration with the API URLs and how to interpret data ([documentation on creating configurations](Configuring-access-to-a-Linked-Data-authority))
+* create configuration with the API URLs and how to interpret data results (See [documentation on creating configurations](Configuring-access-to-a-Linked-Data-authority).)
 
 Place the new configuration in... `config/authorities/linked_data` directory.
 
@@ -50,7 +50,7 @@ Authority: | Use the name of the configuration file (e.g. oclc_fast.json has the
 
 **Subauthorities:**
 
-Subauthorities are defined in the configuraiton file.  They are defined separately for search and term fetch.
+Subauthorities, if supported, are defined in the configuraiton file.  They are defined separately for search and term fetch.
 
 For oclc_fast, the config file defines the search subauthorities as...
 
@@ -66,7 +66,7 @@ For oclc_fast, the config file defines the search subauthorities as...
       "alt_lc":         "oclc.altlc"
     }
 
-NOTE: The key in the subauthorities hash is the subauthority name for QA.  The value in the subauthorities hash is the value required by the external authority's API.  For more information, see the [configuration documentation](Configuring-access-to-a-Linked-Data-authority).
+NOTE: The key in the subauthorities hash is the subauthority name used in QA requests.  The value in the subauthorities hash is the value required by the external authority's API.  For more information on configuring subauthorities, see the [configuration documentation](Configuring-access-to-a-Linked-Data-authority).
 
 ----
 

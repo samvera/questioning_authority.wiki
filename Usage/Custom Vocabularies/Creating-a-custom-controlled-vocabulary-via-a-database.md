@@ -4,6 +4,8 @@ When the custom controlled vocabulary is larger or may change often, the terms c
 
 ### Prerequisites
 
+NOTE: This section describes setting up the database manually.  You may want to explore work done by Georgia State University Library that imports a controlled vocabulary into QA tables using an import script they wrote.  https://github.com/gsu-library/controlled_vocabulary_importer
+
 #### Create the local authority tables in the database
 
 ONE TIME ONLY:  If you are creating multiple database backed custom controlled vocabularies, perform this step only once.

@@ -1,4 +1,4 @@
-! Coming Soon !
+## QA_CONFIG_VERSION 2.0
 
 ### Overview
 
@@ -434,3 +434,12 @@ You can add linked data authorities by adding configuration files to your rails 
 ##### Modify existing configuration
 To modify one of the QA supplied configurations, copy it to your app in `Rails.root/config/authorities/linked_data/YOUR_AUTH.json`.  Make your modifications to the json configuration file in your app.
 
+
+----
+
+### Change log and notes of differences from QA CONFIG VERSION 1.0 to 2.0 
+
+* Addition of a QA_CONFIG_VERSION number in the configuration file.  Some changes from 1.0 to 2.0 are not backward compatible.  The original linked data configuration supported by QA releases prior to QA 4.0 did not include specification of a version number. Any config without a version number will be assumed to be version 1.0.  
+* Addition of extended context configuration for searching optionally returns basic results + extended context for each result
+* Enhanced language processing for literals. Language processing can be turned off for a configuration to avoid processing language in situations where the data may no follow standards or inconsistently implements language tags on literals.  The enhancements apply to all config versions.
+* Correct the processing of {?var} to translate to `var=_value_` instead of just `_value_`.  Add processing of {var} which translates to `_value_`.  This is not backward compatible with 1.0 configs since the processing of {?var} has changed.  The code does check the config version and uses the appropriate approach with no version specified assumed to be 1.0.  1.0 configs are deprecated and should be updated to 2.0.
