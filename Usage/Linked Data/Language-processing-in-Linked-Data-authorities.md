@@ -6,9 +6,9 @@ Some linked data authorites tag literals with a language (e.g. 'milk@en', 'Milch
 
 Language can be specified in multiple places.  They are listed here in priority order with highest priority first.  If the language is not specified at a higher priority location, then the next highest language specification that does exist will be used.
 
-#1 Passed as part of the request URL 
-#2 Defined in the authority configuration
-#3 Sitewide preferred language
+# Passed as part of the request URL 
+# Defined in the authority configuration
+# Sitewide preferred language
 
 In general, when a language is specified, literals will be returned if the literal is not tagged (e.g. 'milk') or if the literal matches the language 
 
