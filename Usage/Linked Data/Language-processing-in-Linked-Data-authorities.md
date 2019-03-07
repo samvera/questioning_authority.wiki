@@ -14,9 +14,11 @@ In general, when a language is specified, literals will be returned if the liter
 
 Examples:
 
-   ['milk@en', 'Milch@de', 'lait@fr'] requesting 'de' will return only ['Milch@de']
-   ['milk', 'Milch@de', 'lait@fr'] requesting 'de' will return only ['Milch@de', 'milk']
-   ['milk@en', 'Milch@de', 'lait@fr'] requesting ['fr','de'] will return only ['Milch@de', 'lait@fr']
+```
+['milk@en', 'Milch@de', 'lait@fr'] requesting 'de' will return only ['Milch@de']
+['milk', 'Milch@de', 'lait@fr'] requesting 'de' will return only ['Milch@de', 'milk']
+['milk@en', 'Milch@de', 'lait@fr'] requesting ['fr','de'] will return only ['Milch@de', 'lait@fr']
+```
 
 ### Configuring for language
 
@@ -26,10 +28,12 @@ Example: The following example searches the cached Agrovoc vocabulary in French 
 
 https://lookup.ld4l.org/authorities/search/linked_data/agrovoc_ld4l_cache?q=lait&maxRecords=4&lang=fr)
 
-   [{"uri":"http://aims.fao.org/aos/agrovoc/c_1a3a6e9a","id":"http://aims.fao.org/aos/agrovoc/c_1a3a6e9a","label":"lait d'avoine"},
-    {"uri":"http://aims.fao.org/aos/agrovoc/c_54e9f6e0","id":"http://aims.fao.org/aos/agrovoc/c_54e9f6e0","label":"lait d'amande"}, 
-    {"uri":"http://aims.fao.org/aos/agrovoc/c_16076","id":"http://aims.fao.org/aos/agrovoc/c_16076","label":"Lait de bufflesse"},
-    {"uri":"http://aims.fao.org/aos/agrovoc/c_4826","id":"http://aims.fao.org/aos/agrovoc/c_4826","label":"Lait"}]
+```
+[{"uri":"http://aims.fao.org/aos/agrovoc/c_1a3a6e9a","id":"http://aims.fao.org/aos/agrovoc/c_1a3a6e9a","label":"lait d'avoine"},
+ {"uri":"http://aims.fao.org/aos/agrovoc/c_54e9f6e0","id":"http://aims.fao.org/aos/agrovoc/c_54e9f6e0","label":"lait d'amande"}, 
+ {"uri":"http://aims.fao.org/aos/agrovoc/c_16076","id":"http://aims.fao.org/aos/agrovoc/c_16076","label":"Lait de bufflesse"},
+ {"uri":"http://aims.fao.org/aos/agrovoc/c_4826","id":"http://aims.fao.org/aos/agrovoc/c_4826","label":"Lait"}]
+```
 
 NOTES: 
 * The search term (e.g. `q=lait`) is in the specified language (e.g. `lang=fr`).  Support for this is determined by the authority.
@@ -54,5 +58,5 @@ Some authorities do not tag languages or tag in a way that they are not sufficie
 TODO
 
 ### Sorting of when multiple literals match requested language(s)
-
+ß
 TODO
