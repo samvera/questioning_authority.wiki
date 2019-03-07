@@ -72,4 +72,4 @@ _Not supported_
 
 _Provide a link to the documentation that was used to build this connection to the authority._
 
-OCLC documents there FAST API at...  http://www.oclc.org/developer/develop/web-services/fast-api/assign-fast.en.html
+OCLC documents their FAST API at...  http://www.oclc.org/developer/develop/web-services/fast-api/assign-fast.en.html

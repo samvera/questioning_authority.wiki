@@ -19,6 +19,8 @@ You should see about 10 results for this URL.
 
 #### Step 2: Register your GeoNames account name in QA
 
+Put the following statement in an initializer and restart the rails server.
+
 ```ruby
 Qa::Authorities::Geonames.username = 'YOUR_ACCOUNT_NAME'
 
@@ -94,4 +96,4 @@ _Not supported_
 
 ### Documentation
 
-GeoNames documents there API at...  https://www.geonames.org/export/web-services.html
+GeoNames documents their API at...  https://www.geonames.org/export/web-services.html

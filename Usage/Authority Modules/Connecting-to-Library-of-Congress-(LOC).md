@@ -88,4 +88,4 @@ _Not supported_
 
 ### Documentation
 
-LOC documents there API at...  Techcenter -> [Searching](https://id.loc.gov/techcenter/searching.html)
+LOC documents their API at...  Techcenter -> [Searching](https://id.loc.gov/techcenter/searching.html)

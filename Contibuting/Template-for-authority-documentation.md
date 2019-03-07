@@ -88,4 +88,4 @@ Result:
 
 _REMOVE THESE INSTRUCTIONS Provide a link to the documentation that was used to build this connection to the authority._
 
-_Authority_name_ documents there API at...  http://example.url.to.authority.documentation
+_Authority_name_ documents their API at...  http://example.url.to.authority.documentation
