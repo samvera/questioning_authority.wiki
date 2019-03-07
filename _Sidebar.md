@@ -17,6 +17,8 @@
 
 **Linked Data Access to Authorities**  
 * [[Using the Linked Data module to access authorities]]
+* [[Configuring access to a Linked Data authority]]
+* [[Language processing in Linked Data authorities]]
 ----
 **Contributing to Questioning Authority**
 * [[Contributing a new external authority]]

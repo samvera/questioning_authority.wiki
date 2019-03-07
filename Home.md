@@ -24,8 +24,8 @@ on how to contribute new authorities to QA.
 
 ### Connecting to authorities via linked data  
 * [[Using the Linked Data module to access authorities]]
-  * [[Configuring access to a Linked Data authority]]
-  * [[Language processing in linked Data authorities]]
+* [[Configuring access to a Linked Data authority]]
+* [[Language processing in linked Data authorities]]
 
 ----
 
