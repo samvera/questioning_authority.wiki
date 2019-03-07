@@ -1,6 +1,6 @@
 ## Overview
 
-This documentation addresses adding a new authority that accesses a non-linked data API for an authority.  Not all the authorities have
+This documentation addresses contributing a new authority that accesses a non-linked data API for an authority.  Not all the authorities have
 taken the same implementation approach.  This document attempts to lay out the best practices for adding authorities to maximize the use 
 of common method names.
 

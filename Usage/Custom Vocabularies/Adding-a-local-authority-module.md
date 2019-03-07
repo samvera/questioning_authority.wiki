@@ -1,12 +1,12 @@
 ### Overview
 
-For complex custom controlled vocabularies that require extra processing to be able to process search or fetch requests, a local module similar to those created for inclusion in QA can be created.  It is recommended that you look at [[Adding a new external authority]] for details on creating a module.  The only difference is that your module will be defined in your local app as opposed to being added to the QA code base.  If your module is of general interest to the community, you are encouraged to submit a PR to contribute your module to core QA.
+For complex custom controlled vocabularies that require extra processing to be able to process search or fetch requests, a local module similar to those created for inclusion in QA can be created.  It is recommended that you look at [[Contributing a new external authority]] for details on creating a module.  The only difference is that your module will be defined in your local app as opposed to being added to the QA code base.  If your module is of general interest to the community, you are encouraged to submit a PR to contribute your module to core QA.
 
 ### Prerequisites
 
 #### Write the module
 
-Write a class (e.g. 'LocalNames') that implements the `#search`, `#find`, and `#all` methods that will be called from `TermsController`.  See [[Adding a new external authority]] for more information on the typical implementation of these methods.
+Write a class (e.g. 'LocalNames') that implements the `#search`, `#find`, and `#all` methods that will be called from `TermsController`.  See [[Contributing a new external authority]] for more information on the typical implementation of these methods.
 
 This is a basic pattern you can follow for the module class.
 
