@@ -10,8 +10,12 @@ Language can be specified in multiple places.  They are listed here in priority 
 2. Defined in the authority configuration
 3. Sitewide preferred language
 
-In general, when a language is specified, literals will be returned if the literal is not tagged (e.g. 'milk') or if the literal matches the language 
+### Configuring for language
 
+Specifying language is a way to filter out results based on language.  When passing the language as a parameter to the external authority, the filtering out of literals happens at the authority.  In that case, the authority will pass back only literals in the specified language.  Not all authorities support passing a language to their API.
+  
+In all other methods described, the filtering out of literals happens in the QA normalization process.  When a language is specified in a way that QA does the filtering, literals will be returned if the literal is not tagged (e.g. 'milk') or if the literal matches the language. 
+                                                                                                        
 Examples:
 
 ```
@@ -19,10 +23,10 @@ Examples:
 ['milk', 'Milch@de', 'lait@fr'] requesting 'de' will return only ['Milch@de', 'milk']
 ['milk@en', 'Milch@de', 'lait@fr'] requesting ['fr','de'] will return only ['Milch@de', 'lait@fr']
 ```
-
-### Configuring for language
-
+                                                                       
 #### Allowing language to be passed as part of the request URL as a language parameter
+
+TODO... Add config of lang param
 
 Example: The following example searches the cached Agrovoc vocabulary in French and receives back results in French.
 
@@ -41,7 +45,6 @@ NOTES:
 * The external authority must support a language parameter (e.g. `lang`) as part of its access API.
 * This parameter can be applied to `search` and `term` requests based on configuration
 
-TODO... Add config of lang param
 
 #### Defining a default language or set of languages for an authority
 
@@ -58,5 +61,5 @@ Some authorities do not tag languages or tag in a way that they are not sufficie
 TODO
 
 ### Sorting of when multiple literals match requested language(s)
-ß
+
 TODO
