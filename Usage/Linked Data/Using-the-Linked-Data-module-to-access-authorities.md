@@ -7,6 +7,10 @@ Authorities that fit best with this module follow some basic rules...
   * While not required, for best processing, the search results should include a rank predicate that indicates the order of the returned results
 * term fetch API URL allows an ID or URI to be passed and returns data about the term in some serialization of linked data
 
+See also:
+* [[Configuring access to a Linked Data authority]]
+* [[Language processing in Linked Data authorities]]
+
 ### Prerequisites
 
 #### Include required gem for processing linked data
