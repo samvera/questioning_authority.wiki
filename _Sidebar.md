@@ -13,13 +13,13 @@
   * [[Creating a custom controlled vocabulary via YAML]]
   * [[Creating a custom controlled vocabulary via a database]]
   * [[Loading RDF data into database tables]]
-  * [[Adding-a-local-authority-module]]
+  * [[Adding a local authority module]]
 
 **Linked Data Access to Authorities**  
 * [[Using the Linked Data module to access authorities]]
 ----
 **Contributing to Questioning Authority**
-* [[Adding a new external authority]]
+* [[Contributing a new external authority]]
 * [[Template for authority documentation]]
 ----
 

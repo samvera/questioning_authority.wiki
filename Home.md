@@ -20,7 +20,7 @@ on how to contribute new authorities to QA.
   * [[Creating a custom controlled vocabulary via YAML]]
   * [[Creating a custom controlled vocabulary via a database]]
   * [[Loading RDF data into database tables]]
-  * [[Adding-a-local-authority-module]]
+  * [[Adding a local authority module]]
 
 ### Connecting to authorities via linked data  
 * [[Using the Linked Data module to access authorities]]
@@ -31,7 +31,7 @@ on how to contribute new authorities to QA.
 
 ## Contributing to Questioning Authority
 
-* [[Adding a new external authority]]
+* [[Contributing a new external authority]]
 * [[Template for authority documentation]]
 
 ----
