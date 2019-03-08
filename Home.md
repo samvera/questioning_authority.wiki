@@ -27,6 +27,10 @@ on how to contribute new authorities to QA.
 * [[Configuring access to a Linked Data authority]]
 * [[Language processing in linked Data authorities]]
 
+### Additional Usage Documentation
+
+* [[Autocomplete Examples using QA]]
+
 ----
 
 ## Contributing to Questioning Authority
