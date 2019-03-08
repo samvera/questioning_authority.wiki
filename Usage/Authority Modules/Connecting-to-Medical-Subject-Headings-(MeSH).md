@@ -50,7 +50,12 @@ NOTE: The linked data module for QA also provides access to this authority.  It 
 
 Result:
 
-    TBD
+    [
+      {"id":"C535700","label":"Malignant mesenchymal tumor"},
+      {"id":"C562839","label":"Mesothelioma, Malignant"},
+      {"id":"C562740","label":"Hemangiopericytoma, Malignant"}
+      etc.
+    ]
 
 NOTE: The qa request searches the downloaded data in your local database.
 
@@ -60,15 +65,23 @@ NOTE: The qa request searches the downloaded data in your local database.
 
 #### Example fetch:
 
-    /qa/show/mesh/_id_
+    /qa/show/mesh/D000001
     
 Result:
 
-    TBD   
+Results for specific terms may vary according to the term.  This example request might return something like...
+
+    { "id" : "D000001",
+      "label" : "Calcimycin",
+      "tree_numbers" : ["D03.438.221.173"],
+      "synonyms" : ["A-23187", "A23187", "Antibiotic A23187", "A 23187", "A23187, Antibiotic"]
+    }
+
+This is due to the varying nature of each authority source.  However, results for multiple terms, such as a search, we
+should always use the above id and label structure to ensure interoperability at the GUI level.
 
 
 NOTE: The qa request fetches the term from the downloaded data in your local database.
-
 
 ----
 
