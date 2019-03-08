@@ -1,4 +1,10 @@
+## Overview
+
+These represent multiple examples using QA with autocomplete.  These examples may be dated.  It is best to see the documentation for the individual projects in which the autocomplete will be used for the most upto date examples.
+
 ## Hyrax with jQueryUI >= 1.8
+
+See [Hyrax Autocomplete](https://github.com/samvera/hyrax/wiki/Autocomplete-in-Hyrax) documentation in the [samvera/hyrax](https://github.com/samvera/hyrax) project for latest recommendations on adding autocompletes to Hyrax.
 
 If you are using jQueryUI >= 1.8 you can use the [autocomplete function](http://api.jqueryui.com/autocomplete/), for example:
 
