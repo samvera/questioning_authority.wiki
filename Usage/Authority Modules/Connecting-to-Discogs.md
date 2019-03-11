@@ -149,7 +149,7 @@ NOTE: The qa request is converted to the following Discogs request.  This is for
 
 #### Example fetch, JSON-LD format:
 
-    /qa/show/discogs/master/950011
+    /qa/show/discogs/master/950011?format=jsonld
     
 Result:
 
