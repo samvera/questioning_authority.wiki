@@ -37,6 +37,7 @@ on how to contribute new authorities to QA.
 
 * [[Contributing a new external authority]]
 * [[Template for authority documentation]]
+* [[Understanding Existing Authorities]]
 
 ----
 

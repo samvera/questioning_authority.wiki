@@ -23,5 +23,6 @@
 **Contributing to Questioning Authority**
 * [[Contributing a new external authority]]
 * [[Template for authority documentation]]
+* [[Understanding Existing Authorities]]
 ----
 
