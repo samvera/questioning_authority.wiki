@@ -8,6 +8,7 @@ on how to contribute new authorities to QA.
 ## Using Questioning Authority
 
 ### Connecting to authorities via predefined modules
+* [[Connecting to Discogs]]
 * [[Connecting to GeoNames]]
 * [[Connecting to Getty]]
 * [[Connecting to Library of Congress (LOC)]]

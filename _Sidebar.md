@@ -1,6 +1,7 @@
 [[Home]]
 ----
 **Using Questioning Authority**
+* [[Connecting to Discogs]]
 * [[Connecting to GeoNames]]
 * [[Connecting to Getty]]
 * [[Connecting to Library of Congress (LOC)]]
