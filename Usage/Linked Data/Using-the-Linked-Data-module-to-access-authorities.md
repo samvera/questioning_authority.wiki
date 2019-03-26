@@ -37,11 +37,11 @@ Place the new configuration in... `config/authorities/linked_data` directory.
 
 There are existing configurations to many commonly used authorities.  You can get the configuration file and find more documentation about their linked data APIs at...
 
-* dbPedia [2.0 config](https://github.com/ld4p/linked_data_authorities/blob/master/qa_dbpedia/2.0/config/authorities/linked_data/dbpedia_direct.json) [setup instructions](https://github.com/ld4p/linked_data_authorities/blob/master/qa_dbpedia)
-* GeoNames [2.0 config](https://github.com/ld4p/linked_data_authorities/blob/master/qa_geonames/2.0/config/authorities/linked_data/geonames_direct.json) [setup instructions](https://github.com/ld4p/linked_data_authorities/blob/master/qa_geonames)
-* Library of Congress (LOC) [2.0 config](https://github.com/ld4p/linked_data_authorities/blob/master/qa_loc/config/authorities/linked_data/loc_direct.json) [setup instructions](https://github.com/ld4p/linked_data_authorities/blob/master/qa_loc) (NOTE: term fetch access only)
-* NALT (Agricultural Thesaurus) [2.0 config](https://github.com/ld4p/linked_data_authorities/blob/master/qa_nalt/config/authorities/linked_data/nalt_direct.json) [setup instructions](https://github.com/ld4p/linked_data_authorities/blob/master/qa_nalt)
-* OCLC FAST [2.0 config](https://github.com/LD4P/linked_data_authorities/tree/master/qa_oclcfast/2.0/config/authorities/linked_data/oclc_direct.json) [setup instructions](https://github.com/ld4p/linked_data_authorities/blob/master/qa_oclcfast)
+* dbPedia ([2.0 config](https://github.com/ld4p/linked_data_authorities/blob/master/qa_dbpedia/2.0/config/authorities/linked_data/dbpedia_direct.json)) ([setup instructions](https://github.com/ld4p/linked_data_authorities/blob/master/qa_dbpedia))
+* GeoNames ([2.0 config](https://github.com/ld4p/linked_data_authorities/blob/master/qa_geonames/2.0/config/authorities/linked_data/geonames_direct.json)) ([setup instructions](https://github.com/ld4p/linked_data_authorities/blob/master/qa_geonames))
+* Library of Congress (LOC) ([2.0 config](https://github.com/ld4p/linked_data_authorities/blob/master/qa_loc/config/authorities/linked_data/loc_direct.json)) ([setup instructions](https://github.com/ld4p/linked_data_authorities/blob/master/qa_loc)) (NOTE: term fetch access only)
+* NALT (Agricultural Thesaurus) ([2.0 config](https://github.com/ld4p/linked_data_authorities/blob/master/qa_nalt/config/authorities/linked_data/nalt_direct.json)) ([setup instructions](https://github.com/ld4p/linked_data_authorities/blob/master/qa_nalt))
+* OCLC FAST ([2.0 config](https://github.com/LD4P/linked_data_authorities/tree/master/qa_oclcfast/2.0/config/authorities/linked_data/oclc_direct.json)) ([setup instructions](https://github.com/ld4p/linked_data_authorities/blob/master/qa_oclcfast))
 
 To use, simply copy the configuration file and place it in... `config/authorities/linked_data` directory.
 
