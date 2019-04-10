@@ -1,5 +1,7 @@
 ### Overview
 
+#### Pending review
+
 Discogs is a website and crowdsourced database of information about audio recordings, including commercial releases, promotional releases, and bootleg or off-label releases.
 
 [More Information on Discogs](https://www.discogs.com/)
@@ -51,8 +53,9 @@ Authority: | geonames
 
 * master
 * release
+* all
 
-NOTE: If no subauthority is specified, then all records that match the query term are returned. 
+NOTE: The "all"" subauthority returns both masters and releases.
 
 ----
 
@@ -92,6 +95,7 @@ Result:
       etc.
     ]
 
+Use the context to provide additional information about each item in the results display. Also, the Type value can be used in the JavaScript "select" event to set the subauthority for the term fetch.
 
 NOTE: The qa request is converted to the following Discogs request.  This is for information only.  You do not need to know this to use QA.
 
@@ -222,12 +226,14 @@ _Not supported_
 
 ### JavaScript example search and show
 
+In this example the search is using the "all" subauthority, which returns both masters and releases. On the select event, the subauthority gets set to the type that the user selects.
+
 ```
 $('input#discogs').autocomplete({
   minLength: 3,
   source: function(request, response) {
    	$.ajax({
-      url: '/qa/search/discogs/release', 
+      url: '/qa/search/discogs/all', 
 	  type: 'GET',
       dataType: 'json',
 	  data: {
