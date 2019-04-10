@@ -1,6 +1,6 @@
 ### Overview
 
-#### Pending review
+#### Pending review -- [PR #220](https://github.com/samvera/questioning_authority/pull/220)
 
 Discogs is a website and crowdsourced database of information about audio recordings, including commercial releases, promotional releases, and bootleg or off-label releases.
 
@@ -16,7 +16,7 @@ You will need to add the [ruby-rdf/linkeddata](https://github.com/ruby-rdf/linke
 gem 'linkeddata'
 ```
 
-#### Step 2: Signup with GeoNames
+#### Step 2: Signup with Discogs
 
 You need to register for a Discogs account, which is explained on the [Discogs authentication page](https://www.discogs.com/developers/#page:authentication).  Create an application to receive a Consumer Key and Secret. Once you have those, you can run queries like this:
 
@@ -46,7 +46,7 @@ Qa::Authorities::Discogs.discogs_secret = 'CONSUMER_SECRET'
 
 ### Accessing via QA
 
-Authority: | geonames
+Authority: | discogs
 ---------- | --------
 
 **Subauthorities:**
@@ -67,6 +67,7 @@ NOTE: The "all"" subauthority returns both masters and releases.
 
 Result:
 
+```
     [
 	{
 	    "uri": "/Frank-Sinatra-And-The-Modernaires-Sorry-Why-Remind-Me/master/1177655",
@@ -94,6 +95,7 @@ Result:
 	  },
       etc.
     ]
+```
 
 Use the context to provide additional information about each item in the results display. Also, the Type value can be used in the JavaScript "select" event to set the subauthority for the term fetch.
 
@@ -113,6 +115,7 @@ When the format is JSON, Discogs data is returned without being altered. When th
     
 Result:
 
+```
 {
   "status": "Accepted",
   "labels": [
@@ -147,6 +150,8 @@ Result:
   ],
   etc.
 }
+```
+
 NOTE: The qa request is converted to the following Discogs request.  This is for information only.  You do not need to know this to use QA.
 
     https://api.discogs.com/releases/3380671
@@ -157,6 +162,7 @@ NOTE: The qa request is converted to the following Discogs request.  This is for
     
 Result:
 
+```
 {
   "genres": [
     "Jazz"
@@ -211,6 +217,8 @@ Result:
   ],
   etc.
 }
+```
+
 NOTE: The qa request is converted to the following Discogs request.  This is for information only.  You do not need to know this to use QA.
 
     https://api.discogs.com/masters/950011
