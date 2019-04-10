@@ -23,7 +23,8 @@ on how to contribute new authorities to QA.
   * [[Loading RDF data into database tables]]
   * [[Adding a local authority module]]
 
-### Connecting to authorities via linked data  
+### Connecting to authorities via linked data
+* [Connecting to Linked Data authorities](https://github.com/LD4P/linked_data_authorities/blob/master/README.md#vocabularies)
 * [[Using the Linked Data module to access authorities]]
 * [[Configuring access to a Linked Data authority]]
 * [[Language processing in linked Data authorities]]
