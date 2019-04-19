@@ -1,6 +1,25 @@
+**Table of Contents**
+
+* [Overview](#overview)
+  * [Where can language be specified?](#where-can-language-be-specified)
+  * [How is language filtering applied?](#how-is-language-filtering-applied)
+  * [Preventing language processing for a single authority when there is a site wide default](#preventing-language-processing-for-a-single-authority-when-there-is-a-site-wide-default)
+* [Configuring and using language processing](#configuring-and-using-language-processing)
+  * [lang parameter as part of the QA request URL](#lang-parameter-as-part-of-the-QA-request-URL)
+  * [Language in the HTTP_ACCEPT_LANGUAGE request header](#language-in-the-HTTP_ACCEPT_LANGUAGE-request-header)
+  * [Authority specific default](#authority-specific-default)
+  * [Site wide default](#site-wide-default)
+  * [Configuring a language parameter to send language to an authority](#configuring-a-language-parameter-to-send-language-to-an-authority)
+  
 # Overview
 
 Some linked data authorites tag literals with a language (e.g. 'milk@en', 'Milch@de', 'Lait@fr').  When literals are provided in multiple languages, it is desirable to be able to request literals for a specific language for two reasons: 1) provide users terms in their desired language, 2) avoid long results that include the term in every language.  This document describes language processing for the linked data module in QA.
+
+Reference: [w3school's HTML Language Code Reference](https://www.w3schools.com/tags/ref_language_codes.asp)
+
+### Limitations
+
+Language processing requires wither the authority to support language filtering or requires the authority results to have language tagged literals.  If neither of these conditions exist, filtering will not be applied to results.
 
 ## Where can language be specified?
 
@@ -40,23 +59,124 @@ A user can override the authority default and site default by passing in `*` to 
 
 _Caveat: If the language is passed as a parameter to the authority and a default vaule is set for the language parameter, the default for the parameter will be used if the user passes in `*` for the language._
 
-# Configuring for language
+# Configuring and using language processing
 
-## `lang` parameter as part of the QA request URL
+## lang parameter as part of the QA request URL
 
 ### Processing
 
-If the configuration defines a `lang` parameter, the `lang` value will be passed to the authority which will perform the language filtering.  If not defined, the filtering occurs on the QA side with QA filtering results returned from the authority.
+The QA API supports passing `lang=` parameter on search and fetch requests.  If passed in, it will be used as the language ignoring all other language configurations.
 
-_NOTE: You can define a default value for a `lang` parameter defined as part of the URL templates, but if you do, it will short-circuit the remainder of the configurations and processing described in this document.  If a `lang` parameter is not passed in and there is a default defined, the default will be used without any further processing._
+### Configuration
 
-### Limitations
-
-Requires the authority to support language filtering OR requires the authority results to have language tagged literals.  If neither of these conditions exist, filtering will not be applied to results. 
+No configuration required.
 
 ### USAGE
 
-_NOTE: This provides examples for configuring a parameter to pass to the authority for the authority to perform the filtering.  If this is not an option for the authority, do not provide this configuration and the filtering will happen on the QA side providing the results from the authority include language tagged literals._
+The following is an example QA request passing language as part of the URL. 
+
+```
+curl 'http://localhost:3000/qa/search/linked_data/agrovoc_ld4l_cache?q=lait&lang=fr'
+```
+
+## Language in the HTTP_ACCEPT_LANGUAGE request header
+
+### Processing
+
+The QA API supports passing the language code as the `HTTP_ACCEPT_LANGUAGE` in the request header for a QA search or fetch request.  If set in the request header, it will be used as the language unless the user included a `lang=` parameter on the request URL. 
+
+#### Configuration
+
+No configuration required.
+
+### USAGE
+
+The following is an example QA request passing language as part of the http header. 
+
+```
+curl -H 'Accept-Language: fr' 'http://localhost:3000/qa/search/linked_data/agrovoc_ld4l_cache?q=lait'
+```
+
+## Authority specific default
+
+### Processing
+
+If the language is not passed in through a parameter or the request header, QA will look to see if the authority has a default value to use for the language. 
+
+### Configuration
+
+```
+{
+  "term": {
+    ...
+    "language": "en",
+    ...
+  },
+  "search": {
+    ...
+    "language": ["en", "fr"],
+    ...
+  }
+}
+```
+
+### USAGE
+
+The following is an example QA request which does not pass in language. The language will be set to the default language configured for oclc_fast authority if it is defined in the oclc_fast search configuration; otherwise, it will use the site wide default language. 
+
+```
+curl 'http://localhost:3000/qa/search/linked_data/ocld_fast?q=twain'
+```
+
+## Site wide default
+
+### Processing
+
+If the language is not passed in through any other means, QA will look to see if there is a site wide default value to use for language.
+
+### Configuration
+
+#### Installing qa initializer file...
+
+The site wide language default is configured in the qa initializer.  When the `qa:install` generator is run, the qa initializer is installed into `/config/initializers/qa.rb` by the install generator.  The generator will also modify routes and perform other actions.  If this is a new installation of qa, you can run the installer using...
+
+```
+$ rails generate qa:install
+```
+
+OR you can manually copy the qa intializer from `/lib/generators/qa/install/templates/config/initializers/qa.rb` to `/config/intializers/qa.rb`.
+
+#### Configuring site wide default
+
+Edit `/config/intializers/qa.rb` and modify the value for default_language (uncommenting if needed)...
+
+```
+config.default_language = :en
+```
+
+### USAGE
+
+The following is an example QA request which does not pass in language. The language will be set to the default language configured for oclc_fast authority if it is defined in the oclc_fast search configuration; otherwise, it will use the site wide default language. 
+
+```
+curl 'http://localhost:3000/qa/search/linked_data/ocld_fast?q=twain'
+```
+
+## Configuring a language parameter to send language to an authority
+
+### Processing
+
+If the configuration defines a `lang` parameter for the authority's search url or the authority's term url, the `lang` value will be passed to the authority which will perform the language filtering.  If not defined, the filtering occurs on the QA side with QA filtering results returned from the authority.
+
+Determination of which language to use as the value of the `lang` parameter is determined by the other priority processing of language.  See the other sections for more details on determining which language will be used.
+
+### Limitations
+
+Requires the authority to support language filtering. 
+
+### USAGE
+
+_NOTE: This provides examples for configuring a parameter to pass to the authority for the authority to perform the filtering.  If this is not an option for the authority, do not provide this configuration and the filtering will happen on the QA side provided the results from the authority include language tagged literals._
 
 #### Configuration
 
@@ -166,91 +286,4 @@ Also in the same was as for term fetch, you can identify the parameter used by t
 
 #### Example QA request
 
-The following is an example call to QA passing language as part of the URL. 
-
-```
-curl 'http://localhost:3000/qa/search/linked_data/agrovoc_ld4l_cache?q=lait&lang=fr'
-```
-
-## Pass language in the HTTP_ACCEPT_LANGUAGE request header
-
-### Processing
-
-This is processed the same as passing the language as a parameter on the URL.  The only difference is that instead of getting the language from the URL, it gets the language from the request header.  See the previous section for details on configuration and processing. 
-
-### Limitations
-
-Requires the authority to support language filtering OR requires the authority results to have language tagged literals.  If neither of these conditions exist, filtering will not be applied to results.
-
-### USAGE
-
-#### Configuration
-
-This is the same as for the previous section on passing language as a parameter.
-
-#### Example QA request
-
-```
-curl -H 'Accept-Language: fr' 'http://localhost:3000/qa/search/linked_data/agrovoc_ld4l_cache?q=lait'
-```
-
-## Authority specific default
-
-### Processing
-
-If the language is not passed in through a parameter or the request header, QA will look to see if the authority has a default value to use for all requests to that authority.  QA will perform the filtering of results returned from the authority. 
-
-### Limitations
-
-Requires the authority results to have language tagged literals.
-
-### USAGE
-
-#### Configuration
-
-```
-{
-  "term": {
-    ...
-    "language": "en",
-    ...
-  },
-  "search": {
-    ...
-    "language": ["en", "fr"],
-    ...
-  }
-}
-```
-
-## Site wide default
-
-### Processing
-
-If the language is not passed in through a parameter or the request header and there is not a default for the authority, QA will look to see if there is a site wide default value to use for language.
-
-### Limitations
-
-Requires the authority results to have language tagged literals.
-
-### USAGE
-
-#### Configuration
-
-##### Installing qa initializer file...
-
-The site wide language default is configured in the qa initializer.  The qa initializer is installed into `/config/initializers/qa.rb` by the install generator.  The generator will also modify routes and perform other actions.  If this is a new installation of qa, you can run the installer using...
-
-```
-$ rails generate qa:install
-```
-
-OR you can manually copy the qa intializer from `/lib/generators/qa/install/templates/config/initializers/qa.rb` to `/config/intializers/qa.rb`.
-
-##### Configuring site wide default
-
-Edit `/config/intializers/qa.rb` and modify the value for (uncommenting if needed)...
-
-```
-config.default_language = :en
-```
+All previous examples of QA requests work for passing language to the authority for filtering.  The key requirement to use authority filtering is that the authority supports a language parameter which can be used to pass language as part of the request to the authority.
