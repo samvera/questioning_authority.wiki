@@ -27,7 +27,7 @@ Language processing requires either the authority to support language filtering 
 Some linked data authorites tag literals with a language (e.g. 'milk@en', 'Milch@de', 'Lait@fr').  When an authority has literals in multiple languages, it is desirable to be able to request literals for a specific language for two reasons: 
 
 1. provide users terms in their desired language 
-2. avoid long results that include the term in every language  
+2. avoid long results that include the term in multiple languages  
 
 ## Where can language be specified?
 
