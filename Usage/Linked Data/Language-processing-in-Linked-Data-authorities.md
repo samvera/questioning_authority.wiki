@@ -18,16 +18,16 @@ This document describes language processing for the linked data module in QA.
 
 Reference: [w3school's HTML Language Code Reference](https://www.w3schools.com/tags/ref_language_codes.asp)
 
+### Limitations
+
+Language processing requires either the authority to support language filtering or requires the authority results to have language tagged literals.  If neither of these conditions exist, filtering will not be applied to results.
+
 ## Why perform language filtering?
 
 Some linked data authorites tag literals with a language (e.g. 'milk@en', 'Milch@de', 'Lait@fr').  When an authority has literals in multiple languages, it is desirable to be able to request literals for a specific language for two reasons: 
 
 1. provide users terms in their desired language 
 2. avoid long results that include the term in every language  
-
-### Limitations
-
-Language processing requires wither the authority to support language filtering or requires the authority results to have language tagged literals.  If neither of these conditions exist, filtering will not be applied to results.
 
 ## Where can language be specified?
 
