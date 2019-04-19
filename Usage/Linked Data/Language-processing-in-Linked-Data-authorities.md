@@ -1,6 +1,7 @@
 **Table of Contents**
 
 * [Overview](#overview)
+  * [Why perform language filtering?](#why-perform-language-filtering)
   * [Where can language be specified?](#where-can-language-be-specified)
   * [How is language filtering applied?](#how-is-language-filtering-applied)
   * [Preventing language processing for a single authority when there is a site wide default](#preventing-language-processing-for-a-single-authority-when-there-is-a-site-wide-default)
@@ -13,9 +14,16 @@
   
 # Overview
 
-Some linked data authorites tag literals with a language (e.g. 'milk@en', 'Milch@de', 'Lait@fr').  When literals are provided in multiple languages, it is desirable to be able to request literals for a specific language for two reasons: 1) provide users terms in their desired language, 2) avoid long results that include the term in every language.  This document describes language processing for the linked data module in QA.
+This document describes language processing for the linked data module in QA.
 
 Reference: [w3school's HTML Language Code Reference](https://www.w3schools.com/tags/ref_language_codes.asp)
+
+## Why perform language filtering?
+
+Some linked data authorites tag literals with a language (e.g. 'milk@en', 'Milch@de', 'Lait@fr').  When an authority has literals in multiple languages, it is desirable to be able to request literals for a specific language for two reasons: 
+
+1. provide users terms in their desired language 
+2. avoid long results that include the term in every language  
 
 ### Limitations
 
