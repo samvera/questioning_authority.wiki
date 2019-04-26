@@ -1,7 +1,5 @@
 ### Overview
 
-#### Pending review -- [PR #220](https://github.com/samvera/questioning_authority/pull/220)
-
 Discogs is a website and crowdsourced database of information about audio recordings, including commercial releases, promotional releases, and bootleg or off-label releases.
 
 [More Information on Discogs](https://www.discogs.com/)
