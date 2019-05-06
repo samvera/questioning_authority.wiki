@@ -162,57 +162,60 @@ Result:
 
 ```
 {
-  "genres": [
-    "Jazz"
-  ],
-  "title": "Blue Moon / You Go To My Head",
-  "year": 1952,
-  "uri": "https://www.discogs.com/Billie-Holiday-And-Her-Orchestra-Blue-Moon-You-Go-To-My-Head/master/950011",
-  "tracklist": [
+  "@context": {
+    "bf2": "http://id.loc.gov/ontologies/bibframe/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
     {
-      "duration": "",
-      "position": "A",
-      "type_": "track",
-      "extraartists": [
+      "@id": "Work1",
+      "bf2:hasPart": [
         {
-          "join": "",
-          "name": "Rodgers & Hart",
-          "anv": "",
-          "tracks": "",
-          "role": "Written-By",
-          "resource_url": "https://api.discogs.com/artists/604171",
-          "id": 604171
-        }
-      ],
-      "title": "Blue Moon"
-    },
-    {
-      "duration": "",
-      "position": "AA",
-      "type_": "track",
-      "extraartists": [
-        {
-          "join": "",
-          "name": "Haven Gillespie",
-          "anv": "Gillespie",
-          "tracks": "",
-          "role": "Written-By",
-          "resource_url": "https://api.discogs.com/artists/583502",
-          "id": 583502
+          "@id": "Work3"
         },
         {
-          "join": "",
-          "name": "J. Fred Coots",
-          "anv": "Coots",
-          "tracks": "",
-          "role": "Written-By",
-          "resource_url": "https://api.discogs.com/artists/583506",
-          "id": 583506
+          "@id": "Work2"
         }
       ],
-      "title": "You Go To My Head"
-    }
-  ],
+      "bf2:genreForm": {
+        "@id": "http://id.loc.gov/authorities/genreForms/gf2014026879"
+      },
+      "bf2:contribution": {
+        "@id": "Work1PrimaryContribution1"
+      },
+      "bf2:title": {
+        "@id": "Work1Title"
+      },
+      "bf2:provisionActivity": {
+        "@id": "Work1ProvisionActivityDate"
+      },
+      "@type": [
+        "bf2:Work",
+        "bf2:Audio"
+      ]
+    },
+    {
+      "@id": "http://id.loc.gov/authorities/genreForms/gf2014026879",
+      "rdfs:label": "Jazz",
+      "@type": "bf2:GenreForm"
+    },
+    {
+      "@id": "Work1PrimaryContribution1",
+      "bf2:agent": {
+        "@id": "Work1PrimaryContribution1Agent"
+      },
+      "@type": "http://id.loc.gov/ontologies/bflc/PrimaryContribution"
+    },
+    {
+      "@id": "Work1Title",
+      "bf2:mainTitle": "Blue Moon / You Go To My Head"
+    },
+    {
+      "@id": "Work1PrimaryContribution1Agent",
+      "rdfs:label": "Billie Holiday And Her Orchestra",
+      "@type": "bf2:Agent"
+    },
   etc.
 }
 ```
