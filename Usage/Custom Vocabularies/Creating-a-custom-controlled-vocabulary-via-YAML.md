@@ -1,6 +1,6 @@
 ### Overview
 
-When the custom controlled vocabulary is small and does not change often, the easiest approach is to define the set of terms by listing them in a YAML file.  The (states vocabulary)[Connecting-to-States-local-controlled-vocabulary.md] is an example of this kind of custom controlled vocabulary that is provided by QA.
+When the custom controlled vocabulary is small and does not change often, the easiest approach is to define the set of terms by listing them in a YAML file.  The [states vocabulary](Connecting-to-States-local-controlled-vocabulary.md) is an example of this kind of custom controlled vocabulary that is provided by QA.
 
 ### Prerequisites
     
