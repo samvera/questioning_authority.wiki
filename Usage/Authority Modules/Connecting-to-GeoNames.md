@@ -8,7 +8,7 @@ The GeoNames geographical database covers all countries and contains over eleven
 
 #### Step 1: Signup with GeoNames
 
-You need to signup for a GeoNames user name on the [GeoNames login page](http://www.geonames.org/login).  Test your ability to connect
+You need to signup for a GeoNames user name on the [GeoNames login page](http://www.geonames.org/login).  _You will need to update your account to allow for public API calls._ Test your ability to connect
 to GeoNames with...
 
 ```
