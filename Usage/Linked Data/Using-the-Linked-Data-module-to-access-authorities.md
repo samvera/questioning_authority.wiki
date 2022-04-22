@@ -3,6 +3,7 @@
 * [Overview](#overview)
 * [Prerequisites](#prerequisites)
 * [Accessing via QA](#accessing-via-qa)
+* [Reload authorities](#reload-authorities)
 * [Example search queries](#example-search-queries)
 * [Example term fetch request](#example-term-fetch-request)
 
@@ -84,10 +85,23 @@ NOTE: The key in the subauthorities hash is the subauthority name used in QA req
 
 ----
 
+### Configure Routes
+
+The examples in this document include a starting path `ENGINE_MOUNT`.  The value of this is typically `qa` or `authorities`.  It is defined in `/config/routes.rb`.
+
+```
+  mount Qa::Engine => '/authorities'
+```
+
 ### Reload authorities
 
 If you add an authority to the directory holding authorities, it won't be picked up until there is a server restart.  But you can force a reload without starting the server using the reload parameter with the reload_token.
 
+```
+/ENGINE_MOUNT/reload/linked_data/authorities?auth_token=YOUR_AUTH_TOKEN
+```
+
+NOTE: YOUR_AUTH_TOKEN is defined in `config/initializers/qa.rb` as `config.authorized_reload_token`.
 
 ---
 
@@ -102,7 +116,7 @@ Configurations generally support the following parameters using a consistent nam
 
 #### Example search OCLC_FAST without a subauthority:
 
-    /qa/search/linked_data/oclc_fast?q=twain&maximumRecords=2
+    /ENGINE_MOUNT/search/linked_data/oclc_fast?q=twain&maximumRecords=2
 
 Result:
 
@@ -118,7 +132,7 @@ NOTE: The qa request is converted to the following OCLC FAST request.  This is f
 
 #### Example search OCLC_FAST with subauthority `personal_name`:
 
-    /qa/search/linked_data/oclc_fast/personal_name?q=twain&maximumRecords=2
+    /ENGINE_MOUNT/search/linked_data/oclc_fast/personal_name?q=twain&maximumRecords=2
 
 Result:
 
@@ -145,7 +159,7 @@ The term fetch supports the following standard parameter for all requests:
 
 #### Example fetch by ID from LOC with subauthority `subjects` as json:
 
-    /qa/show/linked_data/loc/subjects/sh85076841
+    /ENGINE_MOUNT/show/linked_data/loc/subjects/sh85076841
     
 Result:
 
@@ -173,7 +187,7 @@ NOTE: The qa request is converted to the following LOC request.  This is for inf
 
 #### Example fetch by ID from LOC with subauthority `subjects` as json-ld:
 
-    /qa/show/linked_data/loc/subjects/sh85076841
+    /ENGINE_MOUNT/show/linked_data/loc/subjects/sh85076841
     
 Result:
 
@@ -229,7 +243,7 @@ NOTE: The qa request is converted to the following LOC request.  This is for inf
 
 To run this example, copy the [dbpedia_direct.json](https://github.com/ld4p/linked_data_authorities/blob/master/qa_dbpedia/config/authorities/linked_data/dbpedia_direct.json) configuration to `/config/authorities/linked_data/` and restart rails server.
 
-    /qa/fetch/linked_data/dbpedia_direct?uri=http://dbpedia.org/resource/Herbert_F._Johnson_Museum_of_Art
+    /ENGINE_MOUNT/fetch/linked_data/dbpedia_direct?uri=http://dbpedia.org/resource/Herbert_F._Johnson_Museum_of_Art
         
 Result:
 
