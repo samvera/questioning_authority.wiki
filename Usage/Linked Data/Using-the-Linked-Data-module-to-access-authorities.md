@@ -94,6 +94,8 @@ The examples in this document include a starting path `ENGINE_MOUNT`.  The value
   mount Qa::Engine => '/authorities'
 ```
 
+----
+
 ### Reload authorities
 
 If you add an authority to the directory holding authorities, it won't be picked up until there is a server restart.  But you can force a reload without starting the server using the reload parameter with the reload_token.
@@ -110,10 +112,19 @@ NOTE: YOUR_AUTH_TOKEN is defined in `config/initializers/qa.rb` as `config.autho
 
 The linked data module supports many different external linked data authorities.  The OCLC FAST authority, which is included in QA, is being used in these examples to demonstrate how to search for terms using the linked data authority module in QA.
 
-Configurations generally support the following parameters using a consistent naming scheme even if the external authority uses a different name for these parameters:
+All authorities support the following parameters for search:
+* lang - if supported, return literals tagged with this language + literals without language tags (optional)  This can also be set through the `'HTTP_ACCEPT_LANGUAGE'` header
+* context - if `true` and if supported by the authority, additional context will be returned for each response in the query results
+* performance_data - if `true`, the response will include performance data along with the results
+* response_header - if `true`, metadata about the request and response will be included in the response along with the results
+* format - currently only supports `json`
+
+
+Configurations generally support the following parameters using a consistent naming scheme even if the external authority uses a different name for these parameters.  The actual name of the parameter is defined in the configuration.  See `qa_replacement_patterns` in the [example configuration](https://github.com/samvera/questioning_authority/wiki/Configuring-access-to-a-Linked-Data-authority#full-example-including-all-parts).
+
 * q - the string query
-* maxRecords - limit the number of returned records
-* lang - if supported, return literals tagged with this language + literals without language tags
+* maxRecords - limit the number of returned records (optional)
+
 
 #### Example search OCLC_FAST without a subauthority:
 
