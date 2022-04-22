@@ -1,3 +1,13 @@
+**Table of contents**
+
+* [Overview](#overview)
+* [Prerequisites](#prerequisites)
+* [Accessing via QA](#accessing-via-qa)
+* [Example search queries](#example-search-queries)
+* [Example term fetch request](#example-term-fetch-request)
+
+
+
 ### Overview
 
 The linked data module provides access to many authorities using their linked data API.  Common code is used to make requests through the external authorities linked data API and to process the linked data results that are returned.  A configuration file drives describes the access URLs and how to interpret the data that is returned.
@@ -73,6 +83,13 @@ For oclc_fast, the config file defines the search subauthorities as...
 NOTE: The key in the subauthorities hash is the subauthority name used in QA requests.  The value in the subauthorities hash is the value required by the external authority's API.  For more information on configuring subauthorities, see the [configuration documentation](Configuring-access-to-a-Linked-Data-authority).
 
 ----
+
+### Reload authorities
+
+If you add an authority to the directory holding authorities, it won't be picked up until there is a server restart.  But you can force a reload without starting the server using the reload parameter with the reload_token.
+
+
+---
 
 ### Example search queries
 
@@ -248,3 +265,4 @@ _Not supported_
 ### Documentation
 
 Each authority has its own documentation.  The LD4 series of grants has created a resource that has links to many authorities that support access via linked data APIs.  See [ld4p/linked_data_authorities](https://github.com/ld4p/linked_data_authorities) for more information.
+
