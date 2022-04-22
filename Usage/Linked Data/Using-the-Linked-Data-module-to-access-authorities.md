@@ -3,6 +3,7 @@
 * [Overview](#overview)
 * [Prerequisites](#prerequisites)
 * [Accessing via QA](#accessing-via-qa)
+* [Mount engine in routes](#mount-engine-in-routes)
 * [Reload authorities](#reload-authorities)
 * [Example search queries](#example-search-queries)
 * [Example term fetch request](#example-term-fetch-request)
@@ -85,7 +86,7 @@ NOTE: The key in the subauthorities hash is the subauthority name used in QA req
 
 ----
 
-### Configure Routes
+### Mount engine in routes
 
 The examples in this document include a starting path `ENGINE_MOUNT`.  The value of this is typically `qa` or `authorities`.  It is defined in `/config/routes.rb`.
 
