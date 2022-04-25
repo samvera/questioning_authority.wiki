@@ -4,6 +4,7 @@
 * [Prerequisites](#prerequisites)
 * [Accessing via QA](#accessing-via-qa)
 * [Mount engine in routes](#mount-engine-in-routes)
+* [List authorities](#list-authorities)
 * [Reload authorities](#reload-authorities)
 * [Example search queries](#example-search-queries)
 * [Example term fetch request](#example-term-fetch-request)
