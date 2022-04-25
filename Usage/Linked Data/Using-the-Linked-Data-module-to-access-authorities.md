@@ -96,6 +96,17 @@ The examples in this document include a starting path `ENGINE_MOUNT`.  The value
 
 ----
 
+### List authorities
+
+To list all currently loaded authorities:
+```
+/ENGINE_MOUNT/list/linked_data/authorities
+```
+
+NOTE: YOUR_AUTH_TOKEN is defined in `config/initializers/qa.rb` as `config.authorized_reload_token`.
+
+----
+
 ### Reload authorities
 
 If you add an authority to the directory holding authorities, it won't be picked up until there is a server restart.  But you can force a reload without starting the server using the reload parameter with the reload_token.
