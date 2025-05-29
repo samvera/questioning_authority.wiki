@@ -14,6 +14,12 @@ QA provides a wrapper around OCLC's FAST autocomplete service. The following sub
     * form_genre
 * **for term:** TBD
 
+### Configuration
+Configuration for non-linked-data OCLC fast is in file
+https://github.com/samvera/questioning_authority/blob/main/config/authorities/assign_fast/oclc_assign_fast.json .
+
+Note that you should be able to override any of the settings it contains with an identically-named file in YOUR app's config directory. Place the file in config/authorities/assign_fast and the configuration code should detect the file and override QA's defaults with the ones you specify.
+
 ### Prerequisites
 
 _No additional setup required._
