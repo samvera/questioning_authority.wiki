@@ -1,16 +1,6 @@
 ### Overview
 
 QA provides a wrapper around OCLC's FAST autocomplete service. The following subauthorities are available:
-
-### Prerequisites
-
-_No additional setup required._
-
-### Accessing via QA
-
-Authority | assign_fast
---------- | -----------
-
 **Subauthorities:**
 
 * **for search:** <br>
@@ -23,6 +13,16 @@ Authority | assign_fast
     * geographic
     * form_genre
 * **for term:** TBD
+
+### Prerequisites
+
+_No additional setup required._
+
+### Accessing via QA
+
+Authority | assign_fast
+--------- | -----------
+
 
 NOTE: The linked data module for QA also provides access to this authority.  It returns additional data including the URI for terms.  See [[Using-the-Linked-Data-module-to-access-authorities]] for more information.
 
